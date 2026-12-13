@@ -1,0 +1,14 @@
+/* Each mood sets the player's colour variables again (see PLUGINS.md, "Themes"). The accent is left to the listener. */
+html[data-mood="ember"]  { --bg: #140806; --panel: #1f0d09; --elev: #2b140e; --elev-2: #3a1b13; --elev-3: #55291c; --line: rgba(255, 170, 140, .12); --text-2: #e0b9ad; --text-3: #a3796c; }
+html[data-mood="forest"] { --bg: #06110b; --panel: #0b1a12; --elev: #11251a; --elev-2: #173223; --elev-3: #244a34; --line: rgba(150, 230, 180, .12); --text-2: #b5d6c1; --text-3: #7a9e87; }
+html[data-mood="ocean"]  { --bg: #04111a; --panel: #081a26; --elev: #0e2533; --elev-2: #143243; --elev-3: #1f4a62; --line: rgba(140, 210, 255, .12); --text-2: #b0cfe0; --text-3: #7496aa; }
+html[data-mood="plum"]   { --bg: #0f0614; --panel: #180b20; --elev: #22112d; --elev-2: #2e173d; --elev-3: #44235a; --line: rgba(220, 170, 255, .12); --text-2: #d3bde0; --text-3: #9a82a8; }
+html[data-mood="slate"]  { --bg: #0b0e13; --panel: #12161d; --elev: #1a1f28; --elev-2: #232a35; --elev-3: #333d4c; --line: rgba(190, 205, 230, .12); --text-2: #bcc5d3; --text-3: #8590a1; }
+html[data-mood="mocha"]  { --bg: #120d0a; --panel: #1b1410; --elev: #261c16; --elev-2: #32261e; --elev-3: #4a382c; --line: rgba(235, 205, 175, .12); --text-2: #dccbbb; --text-3: #a08d7c; }
+
+.moods-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 10px; padding: 8px 0 4px; }
+.moods-pick { display: flex; flex-direction: column; gap: 6px; align-items: stretch; border: 2px solid transparent; border-radius: 12px; padding: 6px; background: none; color: var(--text); cursor: pointer; font-weight: 600; font-size: 13px; }
+.moods-pick:hover { background: var(--elev); }
+.moods-pick.moods-on { border-color: var(--accent, #fff); }
+.moods-sw { height: 44px; border-radius: 8px; display: flex; overflow: hidden; border: 1px solid rgba(255, 255, 255, .08); }
+.moods-sw i { flex: 1; }

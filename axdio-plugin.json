@@ -1,0 +1,24 @@
+{
+  "id": "moods",
+  "name": "Moods",
+  "version": "1.0.0",
+  "description": "Six dark colour themes for the player: Ember, Forest, Ocean, Plum, Slate and Mocha. Each listener picks their own in Settings, on every device, and the admin chooses what everyone starts with. Your accent colour stays yours.",
+  "author": "xo907",
+  "license": "MIT",
+  "homepage": "https://github.com/xo907/axdio-moods",
+  "axdio": "2.12.0",
+  "api": 2,
+  "category": "themes",
+  "tags": ["theme", "dark", "colours", "personalize"],
+  "icon": "store/icon.png",
+  "app": { "scripts": ["moods.js"], "styles": ["moods.css"] },
+  "settings": {
+    "id": "moods",
+    "title": "Moods",
+    "fields": [
+      { "key": "moods_default", "type": "select", "label": "Theme for everyone", "default": "off", "public": true,
+        "options": [["off", "Axdio's own"], ["ember", "Ember"], ["forest", "Forest"], ["ocean", "Ocean"], ["plum", "Plum"], ["slate", "Slate"], ["mocha", "Mocha"]],
+        "help": "What listeners see until they pick a theme of their own in the player's Settings." }
+    ]
+  }
+}
